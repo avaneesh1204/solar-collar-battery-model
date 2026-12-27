@@ -1,0 +1,21 @@
+collar,step,change,from,to,before,after,flat days per year,gain
+"Normal collar, 30% shade",25% change,Longer time between GPS fixes,60.0,75.0,92.667,94.497,0.0,1.83
+"Normal collar, 30% shade",25% change,Longer time between messages,600.0,750.0,92.667,92.766,0.0,0.099
+"Normal collar, 30% shade",25% change,Bigger panel,0.33,0.413,92.667,93.659,0.0,0.992
+"Normal collar, 30% shade",25% change,Bigger battery,500.0,625.0,92.667,94.166,0.0,1.499
+"Normal collar, 30% shade",25% change,Less shade,0.3,0.225,92.667,93.09,0.0,0.423
+"Normal collar, 30% shade",Double or half,Longer time between GPS fixes,60.0,120.0,92.667,97.047,0.0,4.38
+"Normal collar, 30% shade",Double or half,Longer time between messages,600.0,1200.0,92.667,92.914,0.0,0.247
+"Normal collar, 30% shade",Double or half,Bigger panel,0.33,0.66,92.667,95.625,0.0,2.959
+"Normal collar, 30% shade",Double or half,Bigger battery,500.0,1000.0,92.667,96.334,0.0,3.667
+"Normal collar, 30% shade",Double or half,Less shade,0.3,0.15,92.667,93.513,0.0,0.847
+"Hard case, 80% shade",25% change,Longer time between GPS fixes,60.0,75.0,39.762,80.906,0.0,41.144
+"Hard case, 80% shade",25% change,Longer time between messages,600.0,750.0,39.762,42.782,0.0,3.02
+"Hard case, 80% shade",25% change,Bigger panel,0.33,0.413,39.762,81.724,0.0,41.962
+"Hard case, 80% shade",25% change,Bigger battery,500.0,625.0,39.762,50.036,0.0,10.274
+"Hard case, 80% shade",25% change,Less shade,0.8,0.6,39.762,90.902,0.0,51.14
+"Hard case, 80% shade",Double or half,Longer time between GPS fixes,60.0,120.0,39.762,92.912,0.0,53.15
+"Hard case, 80% shade",Double or half,Longer time between messages,600.0,1200.0,39.762,47.305,0.0,7.543
+"Hard case, 80% shade",Double or half,Bigger panel,0.33,0.66,39.762,90.941,0.0,51.179
+"Hard case, 80% shade",Double or half,Bigger battery,500.0,1000.0,39.762,64.655,0.0,24.893
+"Hard case, 80% shade",Double or half,Less shade,0.8,0.4,39.762,92.102,0.0,52.34

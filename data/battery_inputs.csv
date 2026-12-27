@@ -1,0 +1,12 @@
+name,value,unit,type,source
+battery_capacity,500,mAh,datasheet,"PKCELL LP503035, typical capacity (450 mAh guaranteed). https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7155/LP503035.pdf"
+battery_voltage,3.7,V,datasheet,"Same datasheet, nominal voltage. Energy = 500 mAh x 3.7 V = 1850 mWh"
+charging_efficiency,0.85,fraction,assumption,"Share of the panel's energy that ends up in the battery. The TI BQ25570 solar charger chip reaches up to 93% (https://ti.com/lit/gpn/BQ25570). 85% allows for weak light and losses in the battery"
+switch_off_charge,0.05,fraction,assumption,"The collar switches off here to protect the battery"
+switch_on_charge,0.15,fraction,assumption,"A flat collar starts again once it has recharged to this level"
+min_charging_temp,0,C,datasheet,"PKCELL LP503035, charging range 0 to 45 C"
+capacity_at_minus_10,0.60,fraction,datasheet,"PKCELL LP503035, at least 300 of 500 mAh at -10 C. I draw a straight line from there to 100% at 25 C"
+self_discharge_per_month,0.05,fraction,published range,"1-2% for the cell plus 3% for its safety circuit. https://batteryuniversity.com/article/elevating-self-discharge"
+age_loss_per_year,0.03,fraction,assumption,"Capacity lost each year just by getting older"
+age_loss_per_full_cycle,0.000667,fraction,datasheet,"PKCELL LP503035, 20% lost after 300 full cycles, shared equally over the cycles"
+old_battery_health,0.80,fraction,assumption,"The old battery in the comparison starts with 80% of its capacity left"

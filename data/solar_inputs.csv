@@ -1,0 +1,10 @@
+name,value,unit,type,source
+latitude,-37.79,degrees,assumption,"Hamilton, in the middle of Waikato"
+longitude,175.28,degrees,assumption,"Hamilton, in the middle of Waikato"
+panel_peak_power,0.33,W,datasheet,"Voltaic P121, 52 x 52 mm, power in full test sunlight (1000 W/m2, cell at 25 C). https://www.sparkfun.com/products/18723"
+panel_tilt,30,degrees,published study,"Tilt from horizontal on a cattle tracker. Schulthess et al. 2023. https://arxiv.org/html/2406.06245v1"
+ground_reflection,0.2,fraction,assumption,"Share of sunlight that grass reflects"
+shade_loss,0.30,fraction,assumption,"Light lost to trees and hedges and to the cow's own head and neck"
+dirt_hair_loss,0.15,fraction,assumption,"Light blocked by mud, dust and hair"
+heating_loss_per_degree,0.004,per C,assumption,"Typical silicon cell loses 0.4% of its power for each degree above 25 C"
+panel_heating,30,C,assumption,"How much hotter than the air the panel gets in full sun"
